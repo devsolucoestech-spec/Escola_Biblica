@@ -1413,14 +1413,7 @@ function SettingsScreen({ school, people, onSaveSchool, onOpenGroups }) {
   ].filter(Boolean).join(" · ");
   const items = [
     ["church", "Dados da igreja", Home, place || "Nome, contato e endereço"],
-    ["departments", "Departamentos", Menu, ""],
-    ["order", "Ordem das turmas", ListChecks, ""],
-    ["campus", "Sede e congregações", Home, ""],
-    ["attendance", "Chamadas e pontuações", ListChecks, ""],
-    ["registry", "Cadastros", UserPlus, ""],
-    ["fields", "Campos do aluno", FileText, ""],
     ["groups", "Grupos de usuários", Shield, ""],
-    ["classAccess", "Acesso de turma", Users, ""],
   ];
 
   if (view === "church") {
